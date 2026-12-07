@@ -1,0 +1,38 @@
+Invoice PDF Generator
+
+Programming Language: Python 3.10+
+Frontend: Tkinter Desktop GUI
+PDF Engine: ReportLab
+Database: SQLite
+Platforms: Windows, macOS, Linux
+
+Software features
+- Professional PDF invoices: Generate branded A4 invoices.
+- Company information: Configure business name, address, email, and phone number.
+- Customer details: Store customer names, billing addresses, and contact information.
+- Itemized billing: Add products or services with quantities and unit prices.
+- Automatic calculations: Calculate subtotals, discounts, taxes, and grand totals.
+- Invoice numbering: Generate unique invoice numbers automatically.
+- Payment tracking: Mark invoices as Draft, Sent, Paid, or Cancelled.
+- Due dates: Set invoice and payment due dates.
+- Multiple currencies: Choose USD, EUR, GBP, MYR, BDT, and other currency codes.
+- SQLite storage: Save invoices and their line items locally.
+- PDF preview: Open generated invoices in your default PDF viewer.
+- Invoice history: Search previous invoices and regenerate PDFs.
+- CSV export: Export invoice records for accounting.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted folder in VS Code or a terminal.
+Step 3: Install the PDF generation library:
+Bash
+python -m pip install -r requirements.txt
+
+Step 4: Launch the application:
+Bash 
+python invoice_pdf_generator.py
+
+Step 5: Enter your business details, customer information, invoice dates, tax rate, and currency.
+Step 6: Add invoice items with descriptions, quantities, and prices.
+Step 7: Click Save Invoice, Preview PDF, or Export PDF.
